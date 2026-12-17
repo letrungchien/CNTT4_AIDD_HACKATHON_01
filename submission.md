@@ -1,7 +1,7 @@
 # PHIẾU NỘP BÀI – HACKATHON 01 (150 PHÚT)
 
 - **Mã đề:** 01
-- **Họ và tên:**
+- **Họ và tên:** Lê Trung Chiến
 - **Lớp:** CNTT4
 - **Link repository GitHub:** https://github.com/letrungchien/CNTT4_AIDD_HACKATHON_01
 - **Hệ điều hành:** Windows 11
