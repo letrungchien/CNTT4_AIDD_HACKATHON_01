@@ -45,3 +45,7 @@ th { background: #f1f5f9; }
 .banner { padding: 10px; border-radius: 6px; margin-bottom: 12px; }
 .banner.ok { background: #dcfce7; color: #166534; }
 .banner.err { background: #fee2e2; color: #991b1b; }
+.actions { white-space: nowrap; }
+.actions button { padding: 4px 8px; margin-right: 4px; }
+table + table { margin-top: 12px; }
+h4 { margin: 16px 0 8px; }
